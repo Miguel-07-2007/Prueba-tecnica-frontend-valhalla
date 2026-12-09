@@ -8,13 +8,12 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
     <header>
         <nav>
+            <a class="brand" href="#home">Software</a>
             <ul>
                 <li><a href="#home">Inicio</a></li>
                 <li><a href="">Nosotros</a></li>
@@ -32,84 +31,95 @@
             </h1>
             <p class="primary-text">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
                 ayudamos a lanzar software confiable.</p>
-            <form action="#">
-                <input type="email" id="email" name="correo" placeholder="example@gmail.com">
+            <form class="signup-form" action="#">
+                <input class="email-input" type="email" id="email" name="correo" placeholder="example@gmail.com">
                 <button type="submit" class="button">Suscribirme</button>
             </form>
         </section>
 
         <section id="about">
-            <p class="tag">Nosotros</p>
-            <h2 class="highlighted-title">El mejor lugar para auditar tu software</h2>
-            <p class="primary-text">Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
-                vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos
-                para corregir.</p>
-            <a class="button" href="#services">Conoce más →</a>
+            <div class="about-content">
+                <p class="tag">Nosotros</p>
+                <h2 class="highlighted-title">El mejor lugar para auditar tu software</h2>
+                <p class="primary-text">Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                    vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos
+                    para corregir.</p>
+                <a class="button" href="#services">Conoce más →</a>
+            </div>
             <img src="assets/img/programmer.jpg" alt="Persona programando">
         </section>
 
         <section id="services">
-            <p class="tag">Cómo funciona</p>
-            <h2 class="highlighted-title">Acompañamos a equipos en toda Latinoamérica</h2>
-            <p class="primary-text">Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
-                mientras crecen.</p>
+            <div class="services-intro">
+                <p class="tag">Cómo funciona</p>
+                <h2 class="highlighted-title">Acompañamos a equipos en toda Latinoamérica</h2>
+                <p class="primary-text">Startups, agencias y áreas de TI confían en nosotros para mantener su software
+                    sano mientras crecen.</p>
+            </div>
             <ul>
-                <li>
+                <li class="service-card">
                     <h3 class="highlighted-title">Publicación</h3>
                     <p class="primary-text">Planea, revisa y publica cada versión con controles de calidad automáticos.
                     </p>
                 </li>
-                <li>
+                <li class="service-card">
                     <h3 class="highlighted-title">Analítica</h3>
                     <p class="primary-text">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.
                     </p>
                 </li>
-                <li>
+                <li class="service-card">
                     <h3 class="highlighted-title">Acompañamiento</h3>
                     <p class="primary-text">Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
                 </li>
             </ul>
         </section>
         <section id="faq">
-            <dl>
-                <dt class="primary-text">¿Cómo me registro en el servicio?</dt>
-                <dd class="primary-text">Déjanos tu correo y un asesor te contactará en
-                    menos de 24 horas.</dd>
-                <dt class="primary-text">¿Qué debo preparar antes de empezar?</dt>
-                <dd class="primary-text">Acceso de lectura a tu repositorio y una breve
-                    descripción de tu producto.</dd>
-                <dt class="primary-text">¿Mi empresa necesita un equipo técnico propio?</dt>
-                <dd class="primary-text">No. Nuestro reporte está pensado
-                    para que cualquier persona del negocio entienda las prioridades.</dd>
-            </dl>
-            <h2 class="highlighted-title">¿Cómo podemos ayudarte?</h2>
-            <p class="primary-text">Suscríbete a nuestro boletín y recibe novedades
-                sobre seguridad y buenas prácticas.</p>
+            <div class="faq-content">
+                <dl>
+                    <dt class="primary-text">¿Cómo me registro en el servicio?</dt>
+                    <dd class="primary-text">Déjanos tu correo y un asesor te contactará en
+                        menos de 24 horas.</dd>
+                    <dt class="primary-text">¿Qué debo preparar antes de empezar?</dt>
+                    <dd class="primary-text">Acceso de lectura a tu repositorio y una breve
+                        descripción de tu producto.</dd>
+                    <dt class="primary-text">¿Mi empresa necesita un equipo técnico propio?</dt>
+                    <dd class="primary-text">No. Nuestro reporte está pensado
+                        para que cualquier persona del negocio entienda las prioridades.</dd>
+                </dl>
+            </div>
+            <div class="newsletter-content">
+                <h2 class="highlighted-title">¿Cómo podemos ayudarte?</h2>
+                <p class="primary-text">Suscríbete a nuestro boletín y recibe novedades
+                    sobre seguridad y buenas prácticas.</p>
 
-            <form action="#">
-                <input type="email" id="newsletter-email" name="correo" placeholder="example@gmail.com">
-                <button type="submit" class="button">Suscribirme</button>
-            </form>
+                <form class="signup-form" action="#">
+                    <input class="email-input" type="email" id="newsletter-email" name="correo"
+                        placeholder="example@gmail.com">
+                    <button type="submit" class="button">Suscribirme</button>
+                </form>
+            </div>
         </section>
 
         <section id="testimonials" aria-labelledby="testimonials-title">
             <p class="tag">Testimonios</p>
             <h2 id="testimonials-title" class="highlighted-title">Lo que dicen nuestros clientes</h2>
-            <article class="testimonial-card">
-                <blockquote class="primary-text">Encontraron en una semana problemas que llevábamos meses sin ver. El
-                    reporte fue clarísimo.</blockquote>
-                <p class="primary-text">Amelia Ortiz, Gerente general</p>
-            </article>
-            <article class="testimonial-card">
-                <blockquote class="primary-text">Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora
-                    auditamos cada trimestre.</blockquote>
-                <p class="primary-text">Jacobo Restrepo, CTO</p>
-            </article>
-            <article class="testimonial-card">
-                <blockquote class="primary-text">Por fin un reporte técnico que todo el equipo entiende. Las prioridades
-                    quedaron claras desde el día uno.</blockquote>
-                <p class="primary-text">Mariana Quintero, Líder de producto</p>
-            </article>
+            <div class="testimonial-list">
+                <article class="testimonial-card">
+                    <blockquote class="primary-text">Encontraron en una semana problemas que llevábamos meses sin ver.
+                        El reporte fue clarísimo.</blockquote>
+                    <p class="primary-text">Amelia Ortiz, Gerente general</p>
+                </article>
+                <article class="testimonial-card">
+                    <blockquote class="primary-text">Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                        Ahora auditamos cada trimestre.</blockquote>
+                    <p class="primary-text">Jacobo Restrepo, CTO</p>
+                </article>
+                <article class="testimonial-card">
+                    <blockquote class="primary-text">Por fin un reporte técnico que todo el equipo entiende. Las
+                        prioridades quedaron claras desde el día uno.</blockquote>
+                    <p class="primary-text">Mariana Quintero, Líder de producto</p>
+                </article>
+            </div>
         </section>
     </main>
     <footer class="page-footer">
