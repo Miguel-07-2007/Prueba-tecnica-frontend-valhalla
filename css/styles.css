@@ -38,7 +38,7 @@ body {
   color: var(--color-text);
 }
 
-.button input .label {
+.button input .tag {
   border-radius: var(--radius-pill);
   border-color: var(--color-accent);
 }
