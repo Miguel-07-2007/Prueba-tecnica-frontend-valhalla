@@ -15,3 +15,46 @@
   --radius-pill: 999px;
   --radius-card: 24px;
 }
+
+body {
+  background-color: var(--color-bg);
+  font-family: var(--font-family);
+}
+
+.tarjeta-testimonios {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-card);
+}
+
+.pie-de-pagina {
+  background-color: var(--color-footer);
+}
+
+.titulo-destacado {
+  color: var(--color-accent);
+}
+
+.titulo-destacado span {
+  color: var(--color-text);
+}
+
+.boton input .etiqueta {
+  border-radius: var(--radius-pill);
+  border-color: var(--color-accent);
+}
+
+.texto-principal {
+  color: var(--color-text);
+}
+
+.parrafo-secundario {
+  color: var(--color-on-accent);
+}
+
+.texto-sobre-lima {
+  color:  var(--color-on-accent);
+}
+
+#campoinvalido {
+  background-color: var(--color-error);
+}
